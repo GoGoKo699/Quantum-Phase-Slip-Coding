@@ -1,0 +1,16 @@
+# Quantum coding across hidden phase changes
+
+A single quantum code corrects every piecewise-constant phase schedule with up to s hidden changes. Matching bounds separate the redundancy for unknown phases from the cost of unknown cut locations.
+
+The result concerns a single block, fixed positive error and sublinear numbers of hidden phase changes. It does not bound the computational complexity of finding the frame partition, or the zero-error capacity.
+
+## Questions
+
+- [How does one decoder work for all cuts?](science/phase-slips.md) Count strings by walk displacements and use a partition of a frame to protect every allowed phase.
+- [What forces a full logarithm for each cut?](science/packing.md) Build a mixture of permitted phase schedules and compare it with complete dephasing.
+- [Which experiments or analytic limits are checked?](verification/README.md)
+- [How does this differ from earlier results?](references/related-work.md)
+- [Where are the primary sources?](references/bibliography.md)
+- [Which prerequisites lead to the proof?](learning/README.md) The 30 milestones are ordered by dependency.
+- [How do the textbook definitions translate?](learning/bridge.md)
+- [Where should I start?](README.md)
